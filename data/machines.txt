@@ -1,0 +1,4 @@
+CNC-101|Lathe Alpha|CNC Lathe|Hall A - Bay 2
+P-202|Hydraulic Press One|Hydraulic Press|Hall B
+BOIL-303|Boiler Unit|Steam Boiler|Utility Block
+PUMP-404|Coolant Pump|Pump|Hall C
